@@ -2,6 +2,12 @@
 
 The [October30](https://github.com/lekevicius/october30) screen saver by Jonas Lekevicius — 371 Apple logos from the October 30, 2018 event — rebuilt so it runs on Apple Silicon and current macOS.
 
+<p>
+  <img src="screenshots/1.png" width="32%" alt="October30 Native showing a multicolour Apple logo">
+  <img src="screenshots/2.png" width="32%" alt="October30 Native showing a pink Apple logo">
+  <img src="screenshots/3.png" width="32%" alt="October30 Native showing a hand-drawn Apple logo">
+</p>
+
 The original is an Intel-only build from 2018 and shows a blank white screen on modern Macs. This repo keeps the original animation and artwork untouched and replaces only the native host.
 
 ## Install
